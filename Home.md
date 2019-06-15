@@ -10,7 +10,7 @@
 ### 实现一个异步加载资源的管理器
 1.封装异步加载函数<br>
 2.回调函数<br>
-### 实现一个图片下载功能，类名 UImageDownloaderAsync
+### 实现一个图片下载功能
 类UImageDownloaderAsync<br>
 1.缓存目录支持可配置<br>
 2.缓存数量和大小支持可配置<br>
