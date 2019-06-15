@@ -1,6 +1,7 @@
 # 开发日志
 ## 2019-6-15
 ### 今天打算搞个五维图加强版
+类URadarChart，SRadarChart<br>
 1.支持中空<br>
 2.支持顶点微调（已实现）<br>
 3.测试维度使用数组（已实现）<br>
@@ -10,6 +11,7 @@
 1.封装异步加载函数<br>
 2.回调函数<br>
 ### 实现一个图片下载功能，类名 UImageDownloaderAsync
+类UImageDownloaderAsync<br>
 1.缓存目录支持可配置<br>
 2.缓存数量和大小支持可配置<br>
 3.异步加载本地图片<br>
